@@ -18,7 +18,7 @@ class EmployeesService {
   }
 
   async delete(employeeId: string): Promise<void> {
-    await this.callApi('employees/' + employeeId, 'DELETE');
+    await this.callApi('/employees/' + employeeId, 'DELETE');
   }
 
   private async callApiGetResponse<T>(path: string, method: string, body: any = null): Promise<T> {
